@@ -126,4 +126,11 @@ latest release.
   models, IP or MAC addresses, network data — in documentation, comments or examples. Placeholders only:
   `<hostname>`, `<domain>`, `<IP>`.
 
-No license is granted: proprietary material of iride.ch SA, all rights reserved.
+## License
+
+Copyright (C) 2026 iride.ch SA. Released under the GNU General Public License, version 3 only
+(`GPL-3.0-only`); full text in [`LICENSE`](LICENSE). Provided without any warranty.
+
+Whoever distributes a product that incorporates this code must keep the copyright notices and provide
+its source code under the same license. If you use these tools in a commercial product, iride.ch SA would
+appreciate being told: this is a request, not a condition of the license.
